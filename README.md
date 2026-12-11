@@ -24,3 +24,9 @@ Firefox removes temporary add-ons when it restarts. Permanent installation in st
 - The extension checks recognized post, reply, and quote composers. It displays English text on X in either English or French.
 
 The `vendor` folder contains the `extractHashtagsWithIndices` function from [twitter-text 3.1.0](https://github.com/twitter/twitter-text/tree/v3.1.0), bundled for Firefox with its runtime dependencies. The build uses Firefox's native JavaScript features in place of legacy polyfills. Licenses are in `vendor/LICENSES.txt`.
+
+## License
+
+Firefox-AutoHashtags-X is licensed under the GNU General Public License, version 3 only (`GPL-3.0-only`). See [LICENSE](LICENSE).
+
+The bundled third-party components keep their original licenses. See [vendor/LICENSES.txt](vendor/LICENSES.txt) for the Apache 2.0 and MIT license texts and copyright notices.
