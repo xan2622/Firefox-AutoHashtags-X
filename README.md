@@ -1,3 +1,8 @@
+
+
+<img width="854" height="568" alt="image1" src="https://github.com/user-attachments/assets/74237142-1c17-4634-8f5b-8196459207ce" />
+
+
 # Firefox-AutoHashtags-X
 
 This Firefox extension adds your required hashtags to X drafts as you write. Settings are stored in the Firefox profile.
