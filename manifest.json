@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Firefox-AutoHashtags-X",
+  "version": "1.1.0",
+  "description": "Automatically adds your required hashtags to posts on X.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "firefox-autohashtags-x@local.extension",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Firefox-AutoHashtags-X",
+    "default_popup": "options.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://www.x.com/*", "https://twitter.com/*", "https://www.twitter.com/*"],
+      "run_at": "document_start",
+      "js": ["vendor/twitter-text.js", "rules.js", "content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}

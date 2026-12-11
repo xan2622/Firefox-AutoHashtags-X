@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firefox-AutoHashtags-X</title>
+  <link rel="stylesheet" href="options.css">
+  <script defer src="vendor/twitter-text.js"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="options.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Firefox-AutoHashtags-X</h1>
+    <form>
+      <label for="tags">Required hashtags</label>
+      <p id="tags-help">Separate hashtags with spaces or line breaks. Missing hashtags are added as you write a post. Leave this field blank to turn off automatic insertion.</p>
+      <textarea id="tags" rows="4" placeholder="#b3d #bforartists #blender" aria-describedby="tags-help feedback" spellcheck="false"></textarea>
+
+      <button type="submit" disabled>Save</button>
+      <p id="feedback" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

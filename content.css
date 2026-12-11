@@ -1,0 +1,13 @@
+.firefox-autohashtags-x-notice {
+  box-sizing: border-box;
+  display: block;
+  inline-size: 100%;
+  margin-block: 4px 8px;
+  padding: 5px 8px;
+  border-inline-start: 2px solid #1d9bf0;
+  color: inherit;
+  font: 13px/1.45 system-ui, sans-serif;
+  font-weight: 650;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
